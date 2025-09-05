@@ -1,0 +1,59 @@
+
+body {
+  background-color: #E8ECEF;
+}
+
+.secret-text {
+  padding: 30px 0;
+}
+
+.centered {
+    padding-top: 200px;
+    text-align: center;
+}
+
+.displaypicture{
+  margin: auto;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: #e6bbbb solid 4px;
+  overflow: hidden;
+}
+
+.settingsicon{
+  background-image: url("/images/settings.svg");
+}
+.displayname{
+  display: inline-block;
+  font-size: 2rem;
+}
+
+.biowrap {
+  display: grid;
+  background-color: rgb(18, 21, 32);
+  color: #E8ECEF;
+  padding: 30px 40px;
+  grid-template-columns: 1.5fr 6fr 2fr 1fr 1.5fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.card2 {
+    background-color: transparent; 
+    border: none
+}
+
+.footer{
+  color: black;
+  display: grid;
+  width: 600px;
+  margin: 100px auto 50px auto; 
+  grid-template-columns: 3fr 3fr 3fr 3fr;
+  gap: 10px;
+  align-items: center;
+}
+
+.link{
+  color: black;
+}

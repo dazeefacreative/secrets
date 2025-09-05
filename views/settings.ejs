@@ -1,0 +1,33 @@
+<%- include('partials/dashboard-header') %>
+
+  <div class="container mt-5">
+
+    <div class="row">
+      <div class="col-sm-8">
+        <div class="card card2">
+          <div class="card-body">                     
+            <form action="/changepassword" method="POST">
+              <div class="form-group">
+                <label for="password">Current Password</label>
+                <input type="password" class="form-control" name="password">
+              </div>
+              <div class="form-group">
+                <label for="newpassword">New Password</label>
+                <input type="password" class="form-control" name="newpassword">
+              </div>
+              <div>
+
+              </div>
+              <button type="submit" class="btn btn-dark">Change Passwod</button>
+            <% if (message){%>
+              <p style="display: inline-block; margin-left: 20px"> <%- message %></p>
+            <%}%>
+            </form>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <%- include('partials/footer') %>
